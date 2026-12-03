@@ -58,15 +58,15 @@
     wl-clipboard
 
     ramus
-    # cloudflare-warp 
+    #cloudflare-warp 
 
     (import ./foxshot pkgs)
     # (import ./dotnet-mgcb-editor pkgs)
     (pkgs.writeShellScriptBin "yukigram" ''
       exec io.github.yukigram "$@"
     '')
-  ]
-  ++ (with ctx.packages; [
-      ctx.sources.yukigram.packages.${pkgs.system}.nixpak
-    ]);
+  ];
+  # ++ (with ctx.packages; [
+  #     ctx.sources.yukigram.packages.${pkgs.system}.nixpak
+  #   ]);
 }

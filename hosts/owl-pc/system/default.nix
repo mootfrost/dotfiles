@@ -78,10 +78,10 @@
     corefonts
   ];
 
-  virtualisation.virtualbox.host.enable = true;
-  virtualisation.virtualbox.host.enableExtensionPack = true;
-  virtualisation.virtualbox.host.enableKvm = true;
-  virtualisation.virtualbox.host.addNetworkInterface = false;
+  # virtualisation.virtualbox.host.enable = true;
+  # virtualisation.virtualbox.host.enableExtensionPack = true;
+  # virtualisation.virtualbox.host.enableKvm = true;
+  # virtualisation.virtualbox.host.addNetworkInterface = false;
   users.extraGroups.vboxusers.members = [ "owl" ];
 
   virtualisation.docker = {
@@ -98,5 +98,19 @@
     "nix-command"
     "flakes"
   ];
+  programs.nix-ld.enable = true;
   services.openssh.enable = true;
+  programs.proxychains = {
+    enable = true;
+    package = pkgs.proxychains;
+    chain.type = "dynamic";
+    proxies = {
+      myproxy = {
+        enable = true;
+        type = "socks5";
+        host = "127.0.0.1";
+        port = 2080;
+      };
+    };
+  };
 }

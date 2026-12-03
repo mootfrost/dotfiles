@@ -38,17 +38,19 @@
     [
       eza
       android-tools
+      ltex-ls-plus
 
       postman
       direnv
       heimdall
       tinymist
       typst
+      tree
 
       # c#
       dotnetCorePackages.dotnet_8.sdk
-      jetbrains.rider
-      jetbrains.clion
+      # jetbrains.rider
+      # jetbrains.clion
       # jetbrains.clion
       mono
       unityhub
@@ -73,7 +75,7 @@
       httpie
       tokei
       temurin-bin-21
-      jetbrains.idea
+      # jetbrains.idea
 
       rustup
       gnumake
@@ -104,6 +106,8 @@
       shfmt
 
       craftos-pc
+      dig
+      elan
     ]
 
     ++ (with ctx.packages; [

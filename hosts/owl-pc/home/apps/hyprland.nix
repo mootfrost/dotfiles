@@ -93,7 +93,7 @@
       "$mod, mouse_down, workspace, e+1"
       "$mod, B, togglefloating,"
       "$mod, V, exec, cliphist list | tofi | cliphist decode | wl-copy"
-      # "$mod, J, togglesplit,"
+      "$mod, J, togglesplit,"
       "$mod, P, pseudo,"
       "$mod, S, exec, foxshot"
       "$mod, F, fullscreen,"
