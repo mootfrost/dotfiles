@@ -253,9 +253,8 @@
         "lanzaboote": "lanzaboote",
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs_2",
-        "sops": "sops",
-        "yukigram": "yukigram"
-      }
+        "sops": "sops"
+            }
     },
     "rust-overlay": {
       "inputs": {
@@ -295,22 +294,6 @@
       "original": {
         "owner": "Mic92",
         "repo": "sops-nix",
-        "type": "github"
-      }
-    },
-    "yukigram": {
-      "locked": {
-        "lastModified": 1796198770,
-        "narHash": "sha256-5i6oRFs7zhXf+biTbBk1f/87VIT7aQP765ujo0gDm9E=",
-        "owner": "yukigram",
-        "repo": "yukigram",
-        "rev": "5839122383033bb9ae3bdc8be61582837dd92444",
-        "type": "github"
-      },
-      "original": {
-        "owner": "yukigram",
-        "ref": "release",
-        "repo": "yukigram",
         "type": "github"
       }
     }

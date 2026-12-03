@@ -17,7 +17,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
-    yukigram.url = "github:yukigram/yukigram/release";
   };
 
 outputs = inputs@{ self, nixpkgs, ... }:
